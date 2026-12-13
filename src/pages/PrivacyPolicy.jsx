@@ -103,6 +103,16 @@ function PrivacyPolicy() {
         </ul>
         <p dangerouslySetInnerHTML={{ __html: t('privacy.s2.9.p2') }} />
 
+        <h3>{t('privacy.s2.10.title')} <span className="legal__app-tag">Aire</span></h3>
+        <p>{t('privacy.s2.10.p1')}</p>
+        <ul>
+          <li>{t('privacy.s2.10.l1')}</li>
+          <li>{t('privacy.s2.10.l2')}</li>
+          <li>{t('privacy.s2.10.l3')}</li>
+          <li>{t('privacy.s2.10.l4')}</li>
+        </ul>
+        <p>{t('privacy.s2.10.p2')}</p>
+
         <h2>{t('privacy.s3.title')}</h2>
         <table>
           <thead>
@@ -140,6 +150,7 @@ function PrivacyPolicy() {
             <tr><td>CloudKit / iCloud</td><td>Apple</td><td>{t('privacy.s5.t3')}</td><td>{t('privacy.s5.all')}</td></tr>
             <tr><td>WidgetKit</td><td>Apple</td><td>{t('privacy.s5.t5')}</td><td>{t('privacy.s5.all')}</td></tr>
             <tr><td>UserNotifications</td><td>Apple</td><td>{t('privacy.s5.t6')}</td><td>{t('privacy.s5.all')}</td></tr>
+            <tr><td>ActivityKit</td><td>Apple</td><td>{t('privacy.s5.t14')}</td><td>Aire</td></tr>
             <tr><td>Anthropic API (Claude AI)</td><td>Anthropic</td><td>{t('privacy.s5.t7')}</td><td>Crescia</td></tr>
             <tr><td>Cloudflare Workers</td><td>Cloudflare</td><td>{t('privacy.s5.t8')}</td><td>Crescia</td></tr>
           </tbody>

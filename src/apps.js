@@ -1,5 +1,5 @@
 // The apps, in display order. Single source for the home list, the detail
-// pages (/fulcrum, /crescia, /yantar) and SEO metadata/structured data.
+// pages (/fulcrum, /crescia, /yantar, /aire) and SEO metadata/structured data.
 // Plain JS (no JSX) so scripts/prerender.mjs can import it in Node.
 
 export const APPS = [
@@ -46,6 +46,21 @@ export const APPS = [
     seo: {
       title: 'Yantar — Intermittent fasting timer for iPhone | griselhub',
       description: 'Yantar: an intermittent fasting timer for iPhone with real-time body stages, Apple Health integration, widgets and a fasting academy. Private by design.',
+    },
+  },
+  {
+    slug: 'aire',
+    name: 'Aire',
+    icon: '/icons/aire-icon.png',
+    accentColor: '#7c5cff',
+    category: 'HealthApplication',
+    platforms: 'iPhone',
+    featureKeys: ['aire.f.streak', 'aire.f.sos', 'aire.f.body', 'aire.f.sources', 'aire.f.widgets', 'aire.f.private'],
+    appStoreUrl: null,
+    screenshots: 6,
+    seo: {
+      title: 'Aire — Quit smoking & drinking tracker for iPhone | griselhub',
+      description: 'Aire: quit tobacco, alcohol or both. Streak, savings, body recovery with cited sources and a breathing SOS for cravings. No account, no tracking.',
     },
   },
 ]

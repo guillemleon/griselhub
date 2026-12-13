@@ -26,6 +26,7 @@ function TermsOfService() {
           <li><strong>Yantar</strong> — {t('terms.s2.yantar')}</li>
           <li><strong>Crescia</strong> — {t('terms.s2.crescia')}</li>
           <li><strong>Fulcrum</strong> — {t('terms.s2.fulcrum')}</li>
+          <li><strong>Aire</strong> — {t('terms.s2.aire')}</li>
         </ul>
         <p>{t('terms.s2.p2')}</p>
 
@@ -36,6 +37,7 @@ function TermsOfService() {
           <li>{t('terms.s3.l2')}</li>
           <li>{t('terms.s3.l3')}</li>
           <li>{t('terms.s3.l4')}</li>
+          <li dangerouslySetInnerHTML={{ __html: t('terms.s3.aire') }} />
           <li>{t('terms.s3.l5')}</li>
         </ul>
         <p><strong>{t('terms.s3.bottom')}</strong></p>

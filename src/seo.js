@@ -10,24 +10,24 @@ export const CONTACT_EMAIL = 'support@griselhub.com'
 // Route → head metadata. Titles ≤ ~60 chars, descriptions ≤ ~155 chars.
 export const PAGES = {
   '/': {
-    title: 'griselhub — Privacy-first iOS apps: Fulcrum, Crescia & Yantar',
+    title: 'griselhub — Privacy-first iOS apps: Fulcrum, Crescia, Yantar & Aire',
     description:
-      'Independent iOS app studio. Fulcrum (gym, calisthenics & calories), Crescia (personal finance) and Yantar (intermittent fasting). No accounts, no tracking.',
+      'Independent iOS studio: Fulcrum (gym & calories), Crescia (finance), Yantar (fasting) and Aire (quit smoking & drinking). No accounts, no tracking.',
   },
   '/privacy': {
     title: 'Privacy Policy — griselhub',
     description:
-      'How griselhub apps (Fulcrum, Crescia, Yantar) handle your data: stored on your device or your own iCloud, no accounts, no analytics SDKs, no ads.',
+      'How griselhub apps (Fulcrum, Crescia, Yantar, Aire) handle your data: stored on your device or your own iCloud, no accounts, no analytics SDKs, no ads.',
   },
   '/terms': {
     title: 'Terms of Service — griselhub',
     description:
-      'Terms of Service for Fulcrum, Crescia and Yantar, the iOS apps published by griselhub: subscriptions, free trials, health disclaimers and more.',
+      'Terms of Service for Fulcrum, Crescia, Yantar and Aire, the iOS apps published by griselhub: subscriptions, free trials, health disclaimers and more.',
   },
   '/support': {
     title: 'Support & FAQ — griselhub',
     description:
-      'Get help with Fulcrum, Crescia and Yantar: answers to common questions about subscriptions, iCloud sync, privacy and contacting griselhub support.',
+      'Get help with Fulcrum, Crescia, Yantar and Aire: answers to common questions about subscriptions, iCloud sync, privacy and contacting griselhub support.',
   },
 }
 
@@ -35,7 +35,7 @@ for (const app of APPS) PAGES[`/${app.slug}`] = app.seo
 
 export const NOT_FOUND = {
   title: 'Page not found — griselhub',
-  description: 'This page does not exist. Explore Fulcrum, Crescia and Yantar, the privacy-first iOS apps by griselhub.',
+  description: 'This page does not exist. Explore Fulcrum, Crescia, Yantar and Aire, the privacy-first iOS apps by griselhub.',
 }
 
 /** schema.org JSON-LD graph: the studio, the website, and the three apps. */
@@ -66,9 +66,8 @@ export function structuredData(path) {
     description: translations.en[`${app.slug}.description`],
     image: `${SITE_URL}${app.icon}`,
     screenshot: screenshotUrls(app, 'en').map((u) => `${SITE_URL}${u}`),
-    installUrl: app.appStoreUrl,
+    ...(app.appStoreUrl && { installUrl: app.appStoreUrl, sameAs: app.appStoreUrl }),
     url: `${SITE_URL}/${app.slug}`,
-    sameAs: app.appStoreUrl,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
     publisher: { '@id': `${SITE_URL}/#organization` },
   })
